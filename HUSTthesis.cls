@@ -122,7 +122,7 @@
 % draftformat 包含全部的页眉页脚，最终版本的页眉为空，页脚仅有页码
 \newif\ifHUST@finalformat
 \DeclareOption{draftformat}{\HUST@finalformatfalse}
-\DeclareOption{finaOptionlformat}{\HUST@finalformattrue}
+\DeclareOption{finalformat}{\HUST@finalformattrue}
 
 % redheader 页眉红色，页脚红色，页码不变。
 \newif\ifHUST@redheader
